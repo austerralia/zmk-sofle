@@ -14,7 +14,7 @@ manifest:
       revision: main 
     - name: zmk
       remote: zmkfirmware
-      revision: main
+      revision: v0.3.0  # pinned: Zephyr 4.1/HWMv2 migration on main broke this out-of-tree board
       import: app/west.yml
   self:
     path: boards
